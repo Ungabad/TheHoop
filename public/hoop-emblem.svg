@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" role="img" aria-labelledby="title description">
+  <title id="title">The Hoop emblem placeholder</title>
+  <desc id="description">A circular wooden hoop around four earth-toned quadrants and a central four-directions medallion, with a feather motif.</desc>
+  <defs>
+    <clipPath id="inside">
+      <circle cx="170" cy="205" r="115"/>
+    </clipPath>
+    <linearGradient id="wood" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#D6A461"/>
+      <stop offset=".5" stop-color="#A96836"/>
+      <stop offset="1" stop-color="#754329"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="#EBD1A8" stroke-opacity=".16">
+    <circle cx="170" cy="205" r="152" stroke-width="1"/>
+    <circle cx="170" cy="205" r="143" stroke-width="1"/>
+  </g>
+  <circle cx="170" cy="205" r="133" fill="url(#wood)" stroke="#E6C28E" stroke-width="5"/>
+  <circle cx="170" cy="205" r="120" fill="#241711" stroke="#5C3724" stroke-width="3"/>
+  <g clip-path="url(#inside)">
+    <path d="M55 90h115v115H55z" fill="#B83A2D"/>
+    <path d="M170 90h115v115H170z" fill="#2E2B29"/>
+    <path d="M55 205h115v115H55z" fill="#D69E36"/>
+    <path d="M170 205h115v115H170z" fill="#F4EFE6"/>
+    <path d="M170 90v230M55 205h230" stroke="#241711" stroke-width="4" opacity=".8"/>
+    <path d="M72 106h82v82H72zM186 106h82v82h-82zM72 222h82v82H72zM186 222h82v82h-82z" fill="none" stroke="#F7F2EA" stroke-opacity=".42" stroke-width="2"/>
+  </g>
+  <circle cx="170" cy="205" r="49" fill="#241711" stroke="#E5BD79" stroke-width="4"/>
+  <circle cx="170" cy="205" r="38" fill="#C68B44"/>
+  <path d="M170 174 180 195 202 205 180 215 170 237 160 215 138 205 160 195z" fill="#F7F2EA"/>
+  <circle cx="170" cy="205" r="8" fill="#241711"/>
+  <path d="M298 89c30-36 45-59 46-73 15 13 14 29-3 49 16-9 24-19 25-32 13 25 7 54-18 83l-39 46-29-24z" fill="#C68B44" stroke="#F0D8AD" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m279 154 66-81M293 165l68-84M306 175l67-81" fill="none" stroke="#F7F2EA" stroke-width="2" opacity=".8"/>
+  <path d="M318 119c-10 15-21 25-34 31" fill="none" stroke="#EACB96" stroke-width="3"/>
+</svg>
