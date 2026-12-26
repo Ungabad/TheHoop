@@ -8,7 +8,7 @@ export const organization = {
 // TODO: Replace these working summaries and value descriptions with the exact approved
 // mission, vision, about, and values copy from "Shareable of The Hoop.docx".
 export const mission =
-  "We walk alongside young people, adults, and families with culturally responsive mentorship, restorative practices, and pathways to stability and opportunity.";
+  "We walk alongside youth, young adults, and families with culturally responsive mentorship, restorative practices, and pathways to stability and opportunity.";
 
 export const about =
   "The Hoop builds early, relationship-based support for youth and young adults, connecting people with trusted community partners and practical opportunities. Together, we work to address challenges before they deepen and reduce unnecessary involvement with justice and legal systems.";
