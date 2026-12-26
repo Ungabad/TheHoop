@@ -3,8 +3,8 @@
 import { FormEvent, useState } from "react";
 
 const intakeOptions = [
-  { id: "support", label: "Seek support", note: "For me or my family" },
-  { id: "partner", label: "Make a referral", note: "School or community partner" },
+//  { id: "support", label: "Seek support", note: "For me or my family" },
+//  { id: "partner", label: "Make a referral", note: "School or community partner" },
   { id: "volunteer", label: "Get involved", note: "Mentor, volunteer, or sponsor" },
 ] as const;
 
