@@ -27,7 +27,7 @@ export default function Home() {
               </h1>
               <p className="hero-intro">
                 Culturally responsive support for pathways to healing, stability,
-                and opportunity across King County.
+                and opportunity.
               </p>
               <p className="hero-mission">{mission}</p>
               <div className="hero-actions">
